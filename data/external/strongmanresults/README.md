@@ -25,6 +25,7 @@ Column meanings are documented on the source's [open data page](https://strongma
 Kept rows are copied exactly as published. Rows were only removed, never edited:
 
 - **Children's divisions** (division names containing "Kids" or "Junior Titans"). Teen divisions are kept.
+- **Team divisions** (names such as "Open T HW (+)", "co-ed" or "Teams"). OpenStrongman tracks individual results only.
 - **Rows with an email address in any field**, which happens when an email was typed into the athlete name field at the source.
 
 Counts for each file are in `SOURCE.json`.
@@ -35,6 +36,12 @@ Download the nine CSVs from <https://strongmanresults.com/data/> into a folder, 
 
 ```
 node scripts/import-strongmanresults.js <that-folder>
+```
+
+Then rebuild the label table:
+
+```
+node scripts/build-labels.js
 ```
 
 These files are **not** listed in `manifest.json`. They are too large for the

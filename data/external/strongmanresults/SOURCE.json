@@ -7,8 +7,9 @@
     "placements.csv": {
       "source_sha256": "fe0249213974ee2373753b6b34c77a4c11cc2e964ba60708df77e1961bb254e8",
       "source_rows": 60225,
-      "kept_rows": 60159,
+      "kept_rows": 60098,
       "removed_kids_divisions": 31,
+      "removed_team_divisions": 61,
       "removed_email_in_field": 35
     },
     "results-2019.csv": {
@@ -16,6 +17,7 @@
       "source_rows": 290,
       "kept_rows": 290,
       "removed_kids_divisions": 0,
+      "removed_team_divisions": 0,
       "removed_email_in_field": 0
     },
     "results-2020.csv": {
@@ -23,27 +25,31 @@
       "source_rows": 2916,
       "kept_rows": 2916,
       "removed_kids_divisions": 0,
+      "removed_team_divisions": 0,
       "removed_email_in_field": 0
     },
     "results-2021.csv": {
       "source_sha256": "2fc3c4763604561e36906a099fdd8b59ec693f4d2187acafe83bf90a270f6c79",
       "source_rows": 35529,
-      "kept_rows": 35524,
+      "kept_rows": 35508,
       "removed_kids_divisions": 0,
+      "removed_team_divisions": 16,
       "removed_email_in_field": 5
     },
     "results-2022.csv": {
       "source_sha256": "59672e4aa0bd72f9f53e196f96b89119190b628fe3348f549d0cfb1f5745afe0",
       "source_rows": 48325,
-      "kept_rows": 48321,
+      "kept_rows": 48268,
       "removed_kids_divisions": 0,
+      "removed_team_divisions": 53,
       "removed_email_in_field": 4
     },
     "results-2023.csv": {
       "source_sha256": "5d4e0457b61b5ee5f0051eec444a7172268e562f911446181a3297e238551786",
       "source_rows": 52282,
-      "kept_rows": 52282,
+      "kept_rows": 52210,
       "removed_kids_divisions": 0,
+      "removed_team_divisions": 72,
       "removed_email_in_field": 0
     },
     "results-2024.csv": {
@@ -51,13 +57,15 @@
       "source_rows": 54000,
       "kept_rows": 53895,
       "removed_kids_divisions": 80,
+      "removed_team_divisions": 0,
       "removed_email_in_field": 25
     },
     "results-2025.csv": {
       "source_sha256": "69f6a0578afb0d3102dde612d0492b73de84d485d270e4d39627b32df2152edd",
       "source_rows": 52736,
-      "kept_rows": 52692,
+      "kept_rows": 52632,
       "removed_kids_divisions": 0,
+      "removed_team_divisions": 60,
       "removed_email_in_field": 44
     },
     "results-2026.csv": {
@@ -65,6 +73,7 @@
       "source_rows": 47669,
       "kept_rows": 47519,
       "removed_kids_divisions": 60,
+      "removed_team_divisions": 0,
       "removed_email_in_field": 90
     }
   }

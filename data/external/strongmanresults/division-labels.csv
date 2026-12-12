@@ -1,48 +1,48 @@
 sanction,division,rows,level,division_group,sex,age_group,needs_review,review_reason
-pro,Open Men HW,19,,Open,M,,yes,source tag and name disagree on Pro
-pro,Open Men 105kg,15,,Open,M,,yes,source tag and name disagree on Pro
-pro,Open Men 90kg,10,,Open,M,,yes,source tag and name disagree on Pro
-pro,Open Men 120kg,6,,Open,M,,yes,source tag and name disagree on Pro
-pro,Open Men 80kg,5,,Open,M,,yes,source tag and name disagree on Pro
-pro,Open Women HW,5,,Open,F,,yes,source tag and name disagree on Pro
-pro,Masters M MW (105-kg) 40+,4,,Masters,M,40+,yes,source tag and name disagree on Pro; sex read from name
-pro,Masters M SHW (+) 40 +,4,,Masters,M,40+,yes,source tag and name disagree on Pro; sex read from name
-pro,Novice Men HW,4,,Novice,M,,yes,source tag and name disagree on Pro
-pro,Open Women 73kg,4,,Open,F,,yes,source tag and name disagree on Pro
-pro,Masters Men 90kg,3,,Masters,M,,yes,source tag and name disagree on Pro
-pro,Masters Women 82kg,3,,Masters,F,,yes,source tag and name disagree on Pro
-pro,Masters Women HW,3,,Masters,F,,yes,source tag and name disagree on Pro
-pro,Novice Men 105kg,3,,Novice,M,,yes,source tag and name disagree on Pro
-pro,Open M HW (120-kg),3,,Open,M,,yes,source tag and name disagree on Pro; sex read from name
-pro,Open M MW (105-kg),3,,Open,M,,yes,source tag and name disagree on Pro; sex read from name
-pro,Masters M MW (105-kg) 50+,2,,Masters,M,50+,yes,source tag and name disagree on Pro; sex read from name
-pro,Novice Women 82kg,2,,Novice,F,,yes,source tag and name disagree on Pro
-pro,Open M LW (90-kg),2,,Open,M,,yes,source tag and name disagree on Pro; sex read from name
-pro,Open M SHW (+),2,,Open,M,,yes,source tag and name disagree on Pro; sex read from name
-pro,Open W MW (73-kg),2,,Open,F,,yes,source tag and name disagree on Pro; sex read from name
-pro,Open Women 64kg,2,,Open,F,,yes,source tag and name disagree on Pro
-pro,Open Women 82kg,2,,Open,F,,yes,source tag and name disagree on Pro
-pro,Masters M SHW (+) 50+,1,,Masters,M,50+,yes,source tag and name disagree on Pro; sex read from name
-pro,Masters Men 105kg 50+,1,,Masters,M,50+,yes,source tag and name disagree on Pro
-pro,Masters Men 80kg,1,,Masters,M,,yes,source tag and name disagree on Pro
-pro,Masters Men HW,1,,Masters,M,,yes,source tag and name disagree on Pro
-pro,Masters Men HW 50+,1,,Masters,M,50+,yes,source tag and name disagree on Pro
-pro,Masters W MW (73-kg),1,,Masters,F,,yes,source tag and name disagree on Pro; sex read from name
-pro,Masters W SHW (+),1,,Masters,F,,yes,source tag and name disagree on Pro; sex read from name
-pro,Masters Women 64kg,1,,Masters,F,,yes,source tag and name disagree on Pro
-pro,Masters Women 73kg,1,,Masters,F,,yes,source tag and name disagree on Pro
-pro,Novice Men 80kg,1,,Novice,M,,yes,source tag and name disagree on Pro
-pro,Novice Women HW,1,,Novice,F,,yes,source tag and name disagree on Pro
-pro,Open M LW (80-kg),1,,Open,M,,yes,source tag and name disagree on Pro; sex read from name
-pro,Open W SHW (+),1,,Open,F,,yes,source tag and name disagree on Pro; sex read from name
+pro,Open Men HW,19,Amateur,Open,M,,no,
+pro,Open Men 105kg,15,Amateur,Open,M,,no,
+pro,Open Men 90kg,10,Amateur,Open,M,,no,
+pro,Open Men 120kg,6,Amateur,Open,M,,no,
+pro,Open Men 80kg,5,Amateur,Open,M,,no,
+pro,Open Women HW,5,Amateur,Open,F,,no,
+pro,Masters M MW (105-kg) 40+,4,Amateur,Masters,M,40+,no,
+pro,Masters M SHW (+) 40 +,4,Amateur,Masters,M,40+,no,
+pro,Novice Men HW,4,Amateur,Novice,M,,no,
+pro,Open Women 73kg,4,Amateur,Open,F,,no,
+pro,Masters Men 90kg,3,Amateur,Masters,M,,no,
+pro,Masters Women 82kg,3,Amateur,Masters,F,,no,
+pro,Masters Women HW,3,Amateur,Masters,F,,no,
+pro,Novice Men 105kg,3,Amateur,Novice,M,,no,
+pro,Open M HW (120-kg),3,Amateur,Open,M,,no,
+pro,Open M MW (105-kg),3,Amateur,Open,M,,no,
+pro,Masters M MW (105-kg) 50+,2,Amateur,Masters,M,50+,no,
+pro,Novice Women 82kg,2,Amateur,Novice,F,,no,
+pro,Open M LW (90-kg),2,Amateur,Open,M,,no,
+pro,Open M SHW (+),2,Amateur,Open,M,,no,
+pro,Open W MW (73-kg),2,Amateur,Open,F,,no,
+pro,Open Women 64kg,2,Amateur,Open,F,,no,
+pro,Open Women 82kg,2,Amateur,Open,F,,no,
+pro,Masters M SHW (+) 50+,1,Amateur,Masters,M,50+,no,
+pro,Masters Men 105kg 50+,1,Amateur,Masters,M,50+,no,
+pro,Masters Men 80kg,1,Amateur,Masters,M,,no,
+pro,Masters Men HW,1,Amateur,Masters,M,,no,
+pro,Masters Men HW 50+,1,Amateur,Masters,M,50+,no,
+pro,Masters W MW (73-kg),1,Amateur,Masters,F,,no,
+pro,Masters W SHW (+),1,Amateur,Masters,F,,no,
+pro,Masters Women 64kg,1,Amateur,Masters,F,,no,
+pro,Masters Women 73kg,1,Amateur,Masters,F,,no,
+pro,Novice Men 80kg,1,Amateur,Novice,M,,no,
+pro,Novice Women HW,1,Amateur,Novice,F,,no,
+pro,Open M LW (80-kg),1,Amateur,Open,M,,no,
+pro,Open W SHW (+),1,Amateur,Open,F,,no,
 psl,u105kg,10,Amateur,Open,M,,no,
 psl,u90kg,5,Amateur,Open,M,,no,
 psl,Mens Masters u105kg,2,Amateur,Masters,M,,no,
 psl,u125kg,2,Amateur,Open,M,,no,
 psl,u80kg,2,Amateur,Open,M,,no,
-psl,Womens u64kg,2,,Open,F,,yes,source tag and name disagree on Pro
+psl,Womens u64kg,2,Amateur,Open,F,,no,
 psl,u82kg,1,Amateur,Open,F,,no,
-psl,Womens u82kg,1,,Open,F,,yes,source tag and name disagree on Pro
+psl,Womens u82kg,1,Amateur,Open,F,,no,
 sc,Open M MW (231.4-),1470,Amateur,Open,M,,no,
 sc,Open M SHW (+),1385,Amateur,Open,M,,no,
 sc,Open M MW (200.4-),867,Amateur,Open,M,,no,
@@ -114,14 +114,13 @@ sc,Novice W LW (160-),28,Amateur,Novice,F,,no,
 sc,Open M HW (265.4-),27,Amateur,Open,M,,no,
 sc,Teen W,27,Amateur,Teen,F,,no,
 sc,Open W LW (125.4-),26,Amateur,Open,F,,no,
-sc,LWM u231,25,Amateur,,M,,yes,source class_kind varies; division group unclear; sex read from name
+sc,LWM u231,25,Amateur,,M,,yes,source class_kind varies; division group unclear
 sc,Novice M HW (231+),24,Amateur,Novice,M,,no,
 sc,Novice Men (Single Class),23,Amateur,Novice,M,,no,
 sc,Masters W 73kg,22,Amateur,Masters,F,,no,
 sc,Masters Women,22,Amateur,Masters,F,,no,
 sc,Novice W LW (160.4-),22,Amateur,Novice,F,,no,
 sc,Novice Women (Single Class),22,Amateur,Novice,F,,no,
-sc,team_null,22,Amateur,Team,,,yes,sex unknown or mixed
 sc,Masters W 40+,21,Amateur,Masters,F,40+,no,
 sc,Open M MW (265-),21,Amateur,Open,M,,no,
 sc,Masters M LW (231.4-),20,Amateur,Masters,M,,no,
@@ -131,7 +130,7 @@ sc,Masters W MW (160.4-),19,Amateur,Masters,F,,no,
 sc,Novice Men LW (&lt;231),19,Amateur,Novice,M,,no,
 sc,Novice W HW (180.5+),18,Amateur,Novice,F,,no,
 sc,Open M HW (231+),18,Amateur,Open,M,,no,
-sc,Open Men's Pro,18,,Open,M,,yes,source tag and name disagree on Pro
+sc,Open Men's Pro,18,Pro,Open,M,,no,
 sc,Teen Men,18,Amateur,Teen,M,,no,
 sc,Novice Men (any weight),17,Amateur,Novice,M,,no,
 sc,Open M SHW (265.4+),17,Amateur,Open,M,,no,
@@ -157,7 +156,7 @@ sc,Masters W Open,13,Amateur,Masters,F,,no,
 sc,Masters Women (Single Class),13,Amateur,Masters,F,,no,
 sc,Novice W LW (165-),13,Amateur,Novice,F,,no,
 sc,Novice W LW (73kg-),13,Amateur,Novice,F,,no,
-sc,Pro Mens 105kg,13,,Open,M,,yes,source tag and name disagree on Pro
+sc,Pro Mens 105kg,13,Pro,Open,M,,no,
 sc,Masters Men 40+,12,Amateur,Masters,M,40+,no,
 sc,Masters Women Single Class,12,Amateur,Masters,F,,no,
 sc,Men's Intermediate,12,Amateur,Novice,M,,no,
@@ -172,22 +171,22 @@ sc,Masters Men Single Class,11,Amateur,Masters,M,,no,
 sc,Masters W 50+,11,Amateur,Masters,F,50+,no,
 sc,Novice M LW (230-),11,Amateur,Novice,M,,no,
 sc,Novice Men HW (231+),11,Amateur,Novice,M,,no,
-sc,Open Men SHW+ PRO AM,11,,Open,M,,yes,source tag and name disagree on Pro
+sc,Open Men SHW+ PRO AM,11,Pro,Open,M,,no,
 sc,Teen Men 13-15,11,Amateur,Teen,M,13-15,no,
 sc,Women Novice (All Weight Classes),11,Amateur,Novice,F,,no,
 sc,Masters 40+ single weight class,10,Amateur,Masters,M,40+,no,
 sc,Masters M 50+ Open weight class,10,Amateur,Masters,M,50+,no,
-sc,Masters Men HW (-),10,Amateur,Masters,M,,yes,group read from name; sex read from name
+sc,Masters Men HW (-),10,Amateur,Masters,M,,no,
 sc,Novice M HW (200+),10,Amateur,Novice,M,,no,
 sc,Novice M MW (0-),10,Amateur,Novice,M,,no,
 sc,Novice Men 231+,10,Amateur,Novice,M,,no,
 sc,Novice W LW (180-),10,Amateur,Novice,F,,no,
-sc,Open M LW (90kg-) Pro/Am,10,,Open,M,,yes,source tag and name disagree on Pro
+sc,Open M LW (90kg-) Pro/Am,10,Pro,Open,M,,no,
 sc,Open M MW (105kg-),10,Amateur,Open,M,,no,
 sc,Teen M LW (175-),10,Amateur,Teen,M,,no,
 sc,Women Novice,10,Amateur,Novice,F,,no,
-sc,America's Strongest Man Qualifier- Pro/Am,9,,Open,M,,yes,source tag and name disagree on Pro
-sc,LWW u160,9,Amateur,,F,,yes,source class_kind varies; division group unclear; sex read from name
+sc,America's Strongest Man Qualifier- Pro/Am,9,Pro,Open,M,,no,
+sc,LWW u160,9,Amateur,,F,,yes,source class_kind varies; division group unclear
 sc,Masters M 80kg,9,Amateur,Masters,M,,no,
 sc,Masters Men (age 40+),9,Amateur,Masters,M,,no,
 sc,Novice (Single Class),9,Amateur,Novice,F,,no,
@@ -197,7 +196,7 @@ sc,Novice M LW (220.4-),9,Amateur,Novice,M,,no,
 sc,Novice W HW (161+),9,Amateur,Novice,F,,no,
 sc,Open W HW (200.4-),9,Amateur,Open,F,,no,
 sc,SHW Men,9,Amateur,Open,M,,no,
-sc,105kg Pro (231.5-),8,,Open,M,,yes,source tag and name disagree on Pro
+sc,105kg Pro (231.5-),8,Pro,Open,M,,no,
 sc,Masters (Single Class),8,Amateur,Masters,F,,no,
 sc,Masters 50+ single weight class,8,Amateur,Masters,M,50+,no,
 sc,Masters M 50+ HW,8,Amateur,Masters,M,50+,no,
@@ -212,8 +211,8 @@ sc,Novice Mens Single Class,8,Amateur,Novice,M,,no,
 sc,Open M HW (232+),8,Amateur,Open,M,,no,
 sc,Open W LW (140-),8,Amateur,Open,F,,no,
 sc,Open W SHW (180.5+),8,Amateur,Open,F,,no,
-sc,PRO/AM Men's,8,,Open,M,,yes,source tag and name disagree on Pro
-sc,PRO/AM Women's,8,,Open,F,,yes,source tag and name disagree on Pro
+sc,PRO/AM Men's,8,Pro,Open,M,,no,
+sc,PRO/AM Women's,8,Pro,Open,F,,no,
 sc,Masters M HW (231.5+),7,Amateur,Masters,M,,no,
 sc,Masters M MW (0-),7,Amateur,Masters,M,,no,
 sc,Masters M Open 40+,7,Amateur,Masters,M,40+,no,
@@ -234,7 +233,7 @@ sc,Open M MW (220-),7,Amateur,Open,M,,no,
 sc,Open Men HW (231.5+),7,Amateur,Open,M,,no,
 sc,open_mmw_231_nas,7,Amateur,Open,M,,no,
 sc,Women's Open,7,Amateur,Open,F,,no,
-sc,HWW 160+,6,Amateur,,F,,yes,source class_kind varies; division group unclear; sex read from name
+sc,HWW 160+,6,Amateur,,F,,yes,source class_kind varies; division group unclear
 sc,Masters M HW (231+),6,Amateur,Masters,M,,no,
 sc,Masters M HW (300.4-),6,Amateur,Masters,M,,no,
 sc,Masters W LW (-82kg),6,Amateur,Masters,F,,no,
@@ -251,7 +250,7 @@ sc,Novice W MW (160+),6,Amateur,Novice,F,,no,
 sc,Novice W Open,6,Amateur,Novice,F,,no,
 sc,Novice Women's,6,Amateur,Novice,F,,no,
 sc,novice_mmw_231_nas,6,Amateur,Novice,M,,no,
-sc,Open M 105kg- (PRO/AM),6,,Open,M,,yes,source tag and name disagree on Pro
+sc,Open M 105kg- (PRO/AM),6,Pro,Open,M,,no,
 sc,Open M LW (181-),6,Amateur,Open,M,,no,
 sc,Open W HW (160+),6,Amateur,Open,F,,no,
 sc,Open W LW (120.4-),6,Amateur,Open,F,,no,
@@ -260,7 +259,7 @@ sc,open_mmw_105_nas,6,Amateur,Open,M,,no,
 sc,open_mmw_90_nas,6,Amateur,Open,M,,no,
 sc,Teen W HW (+),6,Amateur,Teen,F,,no,
 sc,Women's Novice,6,Amateur,Novice,F,,no,
-sc,HWM 231+,5,Amateur,,M,,yes,source class_kind varies; division group unclear; sex read from name
+sc,HWM 231+,5,Amateur,,M,,yes,source class_kind varies; division group unclear
 sc,Masters 40+,5,Amateur,Masters,F,40+,no,
 sc,Masters M (40+),5,Amateur,Masters,M,,no,
 sc,Masters M 60+,5,Amateur,Masters,M,60+,no,
@@ -287,7 +286,7 @@ sc,Novice Men Single Class,5,Amateur,Novice,M,,no,
 sc,Novice W HW (160.5+),5,Amateur,Novice,F,,no,
 sc,novice_wmw_180_nas,5,Amateur,Novice,F,,no,
 sc,Open M HW (0265.4-),5,Amateur,Open,M,,no,
-sc,Open M LW (80kg-) Pro/Am,5,,Open,M,,yes,source tag and name disagree on Pro
+sc,Open M LW (80kg-) Pro/Am,5,Pro,Open,M,,no,
 sc,Open M SHW,5,Amateur,Open,M,,no,
 sc,Open W HW (180.5+),5,Amateur,Open,F,,no,
 sc,Open W SHW (+),5,Amateur,Open,F,,no,
@@ -347,7 +346,7 @@ sc,Open W HW (161+),4,Amateur,Open,F,,no,
 sc,Open W LW (125-),4,Amateur,Open,F,,no,
 sc,Open W LW (64kg-),4,Amateur,Open,F,,no,
 sc,Open W SHW (82kg+),4,Amateur,Open,F,,no,
-sc,Open Women's Pro,4,,Open,F,,yes,source tag and name disagree on Pro
+sc,Open Women's Pro,4,Pro,Open,F,,no,
 sc,open_wmw_160_nas,4,Amateur,Open,F,,no,
 sc,Teen,4,Amateur,Teen,M,,yes,sex varies within division
 sc,Teen Boys - 13-17 Years Old,4,Amateur,Novice,F,13-17,no,
@@ -358,10 +357,10 @@ sc,Teen M MW (231.4-),4,Amateur,Teen,M,,no,
 sc,Teen W LW (140-),4,Amateur,Teen,F,,no,
 sc,Teen W MW (160.4-),4,Amateur,Teen,F,,no,
 sc,Women Masters (All Weight Classes),4,Amateur,Masters,F,,no,
-sc,Women MW (82kg-) PRO AM,4,,Open,F,,yes,source tag and name disagree on Pro
+sc,Women MW (82kg-) PRO AM,4,Pro,Open,F,,no,
 sc,Womens Masters,4,Amateur,Masters,F,,no,
 sc,Adaptive M HW (0-),3,Amateur,Adaptive,M,,no,
-sc,America's Strongest Woman Qualifier- Pro/Am,3,,Open,F,,yes,source tag and name disagree on Pro
+sc,America's Strongest Woman Qualifier- Pro/Am,3,Pro,Open,F,,no,
 sc,M Masters 40+,3,Amateur,Masters,M,40+,no,
 sc,Masters M 40+ HW (90kg+),3,Amateur,Masters,M,40+,no,
 sc,Masters M 50+ 90kg,3,Amateur,Masters,M,50+,no,
@@ -413,9 +412,9 @@ sc,Open Men HW,3,Amateur,Open,M,,no,
 sc,Open W HW (180.4+),3,Amateur,Open,F,,no,
 sc,Open W HW (181+),3,Amateur,Open,F,,no,
 sc,Open W LW (132-),3,Amateur,Open,F,,no,
-sc,Open W LW (64kg-) Pro/Am,3,,Open,F,,yes,source tag and name disagree on Pro
+sc,Open W LW (64kg-) Pro/Am,3,Pro,Open,F,,no,
 sc,Open W MW (165-),3,Amateur,Open,F,,no,
-sc,Open W MW (73kg-) Pro/Am,3,,Open,F,,yes,source tag and name disagree on Pro
+sc,Open W MW (73kg-) Pro/Am,3,Pro,Open,F,,no,
 sc,Open Women (+),3,Amateur,Open,F,,no,
 sc,Open Women SHW+,3,Amateur,Open,F,,no,
 sc,open_mshw_999_nas,3,Amateur,Open,M,,no,
@@ -596,7 +595,7 @@ sc,open_mlw_80_nas,1,Amateur,Open,M,,no,
 sc,open_mmw_200_nas,1,Amateur,Open,M,,no,
 sc,open_whw_82_nas,1,Amateur,Open,F,,no,
 sc,Pro M HW,1,Pro,Open,M,,no,
-sc,pro_mshw_999_nas,1,,Open,M,,yes,source tag and name disagree on Pro
+sc,pro_mshw_999_nas,1,Amateur,Open,M,,no,
 sc,Special,1,Amateur,Novice,M,,no,
 sc,Special Olympics Division,1,Amateur,Novice,M,,no,
 sc,Teen (All Weight Classes),1,Amateur,Teen,M,,no,
@@ -694,26 +693,22 @@ uss,Open M HW (+),13,Amateur,Open,M,,no,
 uss,Cross Over Men,11,Amateur,Novice,M,,no,
 uss,Hero M LW (220-),10,Amateur,Open,M,,no,
 uss,Veteran M LW,10,Amateur,Open,M,,no,
-uss,Open Mens HW (+),9,Amateur,Open,M,,yes,source class_kind varies; group read from name; sex read from name
+uss,Open Mens HW (+),9,Amateur,Open,M,,yes,source class_kind varies
 uss,Masters M 50+,7,Amateur,Masters,M,50+,no,
 uss,Masters W LW (123-),7,Amateur,Masters,F,,no,
-uss,Open T LW (362-),7,Amateur,Team,,,yes,source class_kind varies; group read from name; sex unknown or mixed
 uss,Transgender Women,7,Amateur,Open,F,,no,
 uss,Cross Over Women,6,Amateur,Novice,F,,no,
 uss,Masters M HW (220+) 60+,6,Amateur,Masters,M,60+,no,
 uss,Masters M Open,6,Amateur,Masters,M,,no,
 uss,Masters W 50+ Single Class,6,Amateur,Masters,F,50+,no,
-uss,Novice T LW (362-),6,Amateur,Team,,,yes,source class_kind varies; group read from name; sex unknown or mixed
-uss,Open co-ed team LW (370-),6,Amateur,Team,,,yes,source class_kind varies; group read from name; sex unknown or mixed
 uss,Open Heavyweight Men over 220,6,Amateur,Open,M,,no,
 uss,Open Lightweight  Men under 220,6,Amateur,Open,M,,no,
-uss,Open Mens LW (421-),6,Amateur,Open,M,,yes,source class_kind varies; group read from name; sex read from name
+uss,Open Mens LW (421-),6,Amateur,Open,M,,yes,source class_kind varies
 uss,Veteran HWM 220+,6,Amateur,Open,M,,no,
 uss,Veteran Men HW (+),6,Amateur,Open,M,,no,
 uss,Masters W LW (165-) 60+,5,Amateur,Masters,F,60+,no,
 uss,Open Heavyweight Women over 150,5,Amateur,Open,F,,no,
 uss,Open M LW (148-),5,Amateur,Open,M,,no,
-uss,Open T HW (+),5,Amateur,Team,,,yes,source class_kind varies; group read from name; sex unknown or mixed
 uss,Open W HW (+),5,Amateur,Open,F,,no,
 uss,Veteran LWM 220-,5,Amateur,Open,M,,no,
 uss,Veteran M MW,5,Amateur,Open,M,,no,
@@ -723,13 +718,11 @@ uss,Masters M  Open,4,Amateur,Masters,M,,no,
 uss,Masters M 50+ Single class,4,Amateur,Masters,M,50+,no,
 uss,Masters M LW (181-),4,Amateur,Masters,M,,no,
 uss,Masters M LW (220-) 60+,4,Amateur,Masters,M,60+,no,
-uss,Novice T HW (+),4,Amateur,Team,,,yes,source class_kind varies; group read from name; sex unknown or mixed
 uss,Open Lightweight Women under 150,4,Amateur,Open,F,,no,
 uss,Open M HW  221 (+),4,Amateur,Open,M,,no,
 uss,Open Novice M,4,Amateur,Novice,M,,no,
-uss,Pro Masters W LW,4,,Masters,F,,yes,source tag and name disagree on Pro
+uss,Pro Masters W LW,4,Pro,Masters,F,,no,
 uss,Pro W HW,4,Pro,Open,F,,no,
-uss,Teams,4,Amateur,Novice,M,,no,
 uss,Worlds Men 82.5kg,4,Amateur,Open,M,,no,
 uss,Active Duty / Spouse M MW,3,Amateur,Open,M,,no,
 uss,Active Duty / Spouse W HW,3,Amateur,Open,F,,no,
@@ -738,13 +731,12 @@ uss,Active Duty M LW,3,Amateur,Open,M,,no,
 uss,Masters W,3,Amateur,Masters,F,,no,
 uss,Masters W Open,3,Amateur,Masters,F,,no,
 uss,Masters Woman age 40+,3,Amateur,Masters,F,40+,no,
-uss,Novice T MW (396-),3,Amateur,Team,,,yes,source class_kind varies; group read from name; sex unknown or mixed
 uss,Open M HW (220+),3,Amateur,Open,M,,no,
 uss,Open M MW (182-220),3,Amateur,Open,M,,no,
 uss,Open M SHW ( over 275+),3,Amateur,Open,M,,no,
 uss,Open Novice W,3,Amateur,Novice,F,,no,
 uss,Open Women,3,Amateur,Open,F,,no,
-uss,Open Women LW (312-),3,Amateur,Open,F,,yes,source class_kind varies; group read from name; sex read from name
+uss,Open Women LW (312-),3,Amateur,Open,F,,yes,source class_kind varies
 uss,Veteran Men MW (220-),3,Amateur,Open,M,,no,
 uss,Worlds Masters M 105kg,3,Amateur,Masters,M,,no,
 uss,Worlds Masters M 50+,3,Amateur,Masters,M,50+,no,
@@ -757,7 +749,6 @@ uss,Active Duty/Spouse HWM 220+,2,Amateur,Open,M,,no,
 uss,Active Duty/Spouse LWW 165-,2,Amateur,Open,F,,no,
 uss,Adaptive W Standing Neuro,2,Amateur,Adaptive,F,,no,
 uss,Hero W HW (165+),2,Amateur,Open,F,,no,
-uss,Masters CO-ED open,2,Amateur,Team,,,yes,group read from name; sex unknown or mixed
 uss,Masters M HW (single class),2,Amateur,Masters,M,,no,
 uss,Masters Men (OPEN CLASS),2,Amateur,Masters,M,,no,
 uss,Masters W 50+,2,Amateur,Masters,F,50+,no,
@@ -765,7 +756,6 @@ uss,Masters W HW (165+) 60+,2,Amateur,Masters,F,60+,no,
 uss,Masters Women,2,Amateur,Masters,F,,no,
 uss,Masters Women 50+,2,Amateur,Masters,F,50+,no,
 uss,Open M HW (221-275),2,Amateur,Open,M,,no,
-uss,Open T MW (396-),2,Amateur,Team,,,yes,group read from name; sex unknown or mixed
 uss,Open W,2,Amateur,Open,F,,no,
 uss,Open W HW 166 (+),2,Amateur,Open,F,,no,
 uss,Pre - Teen Open Class,2,Amateur,Teen,F,,no,
@@ -781,7 +771,7 @@ uss,Active Duty/Spouse Women HW (+),1,Amateur,Open,F,,no,
 uss,Active Duty/Spouse Women MW (165-),1,Amateur,Open,F,,no,
 uss,Adaptive W Standing,1,Amateur,Adaptive,F,,no,
 uss,Masters M HW (+) 50+ World Championship,1,Amateur,Masters,M,50+,no,
-uss,Masters M Pro,1,,Masters,M,,yes,source tag and name disagree on Pro
+uss,Masters M Pro,1,Pro,Masters,M,,no,
 uss,Masters Men’s age 40+,1,Amateur,Masters,M,40+,no,
 uss,Open M LW (up to 181),1,Amateur,Open,M,,no,
 uss,Open W SHW (over 198+),1,Amateur,Open,F,,no,

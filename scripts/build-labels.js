@@ -19,7 +19,8 @@
  * weight_class column from the source.
  *
  * The source files are never edited. Rows that need a human decision are
- * marked needs_review = yes with the reason. No dependencies.
+ * marked needs_review = yes with the reason. Labels read plainly from the
+ * name (for example sex from "Open W") are not marked. No dependencies.
  *
  *   node scripts/build-labels.js
  */
@@ -131,24 +132,19 @@ for (const k of list) {
   const kind = majority(k.kind);
   if (k.kind.size > 1) why.push('source class_kind varies');
 
-  // Pro only when the source tags it pro AND the name says Pro. When the two
-  // disagree the level is left blank for the maintainer (blank beats a guess).
-  const namedPro = /\bpro\b/i.test(k.division);
-  let level = 'Amateur';
-  if (kind === 'pro' && namedPro) level = 'Pro';
-  else if (kind === 'pro' || namedPro) { level = ''; why.push('source tag and name disagree on Pro'); }
+  // Level follows the division name, not the source's pro tag. A pro tag on an
+  // Open, Novice or Masters division usually means the contest was a pro
+  // qualifier; the athletes in it were still amateurs.
+  const level = /\bpro\b/i.test(k.division) ? 'Pro' : 'Amateur';
 
-  // Pro divisions can be masters or open; read which from the name.
   let group = kind === 'pro' ? (groupFromText(k.division) || 'Open') : (GROUPS[kind] || groupFromText(k.division));
   if (!group) why.push('division group unclear');
-  if (!kind && group) why.push('group read from name');
 
   let sex = majority(k.sex);
   if (k.sex.size > 1) why.push('sex varies within division');
   if (!sex) {
     sex = sexFromText(k.division);
-    if (sex) why.push('sex read from name');
-    else why.push('sex unknown or mixed');
+    if (!sex) why.push('sex unknown or mixed');
   }
 
   out.push([k.sanction, k.division, k.n, level, group, sex, ageFromText(k.division),

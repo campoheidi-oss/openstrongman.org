@@ -20373,51 +20373,6 @@ date,competition,sanction,athlete,division,event_num,event,event_type,canonical_
 2022-08-13,Just Be A Strong Ogre 2,sc,Amber Arnett,Masters W HW (161+),3,Axle Clean and Press Away,reps,,reps,17+01:00,17.0,1.0,just-be-a-strong-ogre-2,amber-arnett,,,
 2022-08-13,Just Be A Strong Ogre 2,sc,Amber Arnett,Masters W HW (161+),4,Yoke Walk,distance,,ft,50+00:09.3,50.0,1.0,just-be-a-strong-ogre-2,amber-arnett,,,
 2022-08-13,Just Be A Strong Ogre 2,sc,Amber Arnett,Masters W HW (161+),5,Mammoth Bar Deadlift,reps,,reps,410,410.0,1.0,just-be-a-strong-ogre-2,amber-arnett,,,
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Unknown 66,Open T HW (+),1,Overhead Press,reps,,reps,4,4.0,1.0,iron-maidens-team-showdown,unknown-66,,,
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Unknown 66,Open T HW (+),2,Tandem Rising Bar Max Deadlift,max_weight,deadlift,lb,725,725.0,1.0,iron-maidens-team-showdown,unknown-66,725.0,,unranked
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Unknown 66,Open T HW (+),3,Team Tire Flip,time,,sec,0:53.37,53.37,1.0,iron-maidens-team-showdown,unknown-66,,,
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Unknown 66,Open T HW (+),4,Arm over Arm Tug Your Teammate,time,,sec,0:45.25,45.25,1.0,iron-maidens-team-showdown,unknown-66,,,
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Unknown 66,Open T HW (+),5,Sandbag Over Bar,reps,,reps,4,4.0,1.0,iron-maidens-team-showdown,unknown-66,,,
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Larry Zapatocky,Open T LW (362-),1,Overhead Press,reps,,reps,25,25.0,3.0,iron-maidens-team-showdown,larry-zapatocky,,,
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Unknown 81,Open T LW (362-),1,Overhead Press,reps,,reps,15,15.0,2.0,iron-maidens-team-showdown,unknown-81,,,
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Benjamin Garton,Open T LW (362-),1,Overhead Press,reps,,reps,8,8.0,1.0,iron-maidens-team-showdown,benjamin-garton,,,
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Larry Zapatocky,Open T LW (362-),2,Tandem Rising Bar Max Deadlift,max_weight,deadlift,lb,635,635.0,2.0,iron-maidens-team-showdown,larry-zapatocky,635.0,,unranked
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Unknown 81,Open T LW (362-),2,Tandem Rising Bar Max Deadlift,max_weight,deadlift,lb,765,765.0,3.0,iron-maidens-team-showdown,unknown-81,765.0,,unranked
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Benjamin Garton,Open T LW (362-),2,Tandem Rising Bar Max Deadlift,max_weight,deadlift,lb,545,545.0,1.0,iron-maidens-team-showdown,benjamin-garton,545.0,,unranked
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Larry Zapatocky,Open T LW (362-),3,Team Tire Flip,time,,sec,0:37.99,37.99,2.0,iron-maidens-team-showdown,larry-zapatocky,,,
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Unknown 81,Open T LW (362-),3,Team Tire Flip,time,,sec,0:39.03,39.03,1.0,iron-maidens-team-showdown,unknown-81,,,
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Benjamin Garton,Open T LW (362-),3,Team Tire Flip,time,,sec,0:37.84,37.84,3.0,iron-maidens-team-showdown,benjamin-garton,,,
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Larry Zapatocky,Open T LW (362-),4,Arm over Arm Tug Your Teammate,time,,sec,0:35.15,35.15,2.0,iron-maidens-team-showdown,larry-zapatocky,,,
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Unknown 81,Open T LW (362-),4,Arm over Arm Tug Your Teammate,time,,sec,0:38.97,38.97,1.0,iron-maidens-team-showdown,unknown-81,,,
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Benjamin Garton,Open T LW (362-),4,Arm over Arm Tug Your Teammate,time,,sec,0:32.03,32.03,3.0,iron-maidens-team-showdown,benjamin-garton,,,
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Larry Zapatocky,Open T LW (362-),5,Sandbag Over Bar,reps,,reps,11,11.0,3.0,iron-maidens-team-showdown,larry-zapatocky,,,
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Unknown 81,Open T LW (362-),5,Sandbag Over Bar,reps,,reps,7,7.0,1.0,iron-maidens-team-showdown,unknown-81,,,
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Benjamin Garton,Open T LW (362-),5,Sandbag Over Bar,reps,,reps,10,10.0,2.0,iron-maidens-team-showdown,benjamin-garton,,,
-2022-08-13,The Iron Maidens Teammate Showdown,uss,William Leinart,Novice T HW (+),1,Overhead Press,reps,,reps,1,1.0,1.0,iron-maidens-team-showdown,william-leinart,,,
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Rick Howard,Novice T HW (+),1,Overhead Press,reps,,reps,12,12.0,2.0,iron-maidens-team-showdown,rick-howard,,,
-2022-08-13,The Iron Maidens Teammate Showdown,uss,William Leinart,Novice T HW (+),2,Tandem Rising Bar Max Deadlift,max_weight,deadlift,lb,675,675.0,2.0,iron-maidens-team-showdown,william-leinart,675.0,,unranked
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Rick Howard,Novice T HW (+),2,Tandem Rising Bar Max Deadlift,max_weight,deadlift,lb,585,585.0,1.0,iron-maidens-team-showdown,rick-howard,585.0,,unranked
-2022-08-13,The Iron Maidens Teammate Showdown,uss,William Leinart,Novice T HW (+),3,Team Tire Flip,time,,sec,0:39.47,39.47,1.0,iron-maidens-team-showdown,william-leinart,,,
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Rick Howard,Novice T HW (+),3,Team Tire Flip,time,,sec,0:35.72,35.72,2.0,iron-maidens-team-showdown,rick-howard,,,
-2022-08-13,The Iron Maidens Teammate Showdown,uss,William Leinart,Novice T HW (+),4,Arm over Arm Tug Your Teammate,time,,sec,0:40.47,40.47,1.0,iron-maidens-team-showdown,william-leinart,,,
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Rick Howard,Novice T HW (+),4,Arm over Arm Tug Your Teammate,time,,sec,0:34.41,34.41,2.0,iron-maidens-team-showdown,rick-howard,,,
-2022-08-13,The Iron Maidens Teammate Showdown,uss,William Leinart,Novice T HW (+),5,Sandbag Over Bar,reps,,reps,13,13.0,1.0,iron-maidens-team-showdown,william-leinart,,,
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Rick Howard,Novice T HW (+),5,Sandbag Over Bar,reps,,reps,15,15.0,2.0,iron-maidens-team-showdown,rick-howard,,,
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Unknown 72,Novice T LW (362-),1,Overhead Press,reps,,reps,0,0.0,0.0,iron-maidens-team-showdown,unknown-72,,,
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Frank Sharpe,Novice T LW (362-),1,Overhead Press,reps,,reps,0,0.0,0.0,iron-maidens-team-showdown,frank-sharpe,,,
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Unknown 72,Novice T LW (362-),2,Tandem Rising Bar Max Deadlift,max_weight,deadlift,lb,545,545.0,2.0,iron-maidens-team-showdown,unknown-72,545.0,,unranked
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Frank Sharpe,Novice T LW (362-),2,Tandem Rising Bar Max Deadlift,max_weight,deadlift,lb,455,455.0,1.0,iron-maidens-team-showdown,frank-sharpe,455.0,,unranked
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Unknown 72,Novice T LW (362-),3,Team Tire Flip,time,,sec,0:45.09,45.09,2.0,iron-maidens-team-showdown,unknown-72,,,
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Frank Sharpe,Novice T LW (362-),3,Team Tire Flip,time,,sec,2:00.00,120.0,1.0,iron-maidens-team-showdown,frank-sharpe,,,
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Unknown 72,Novice T LW (362-),4,Arm over Arm Tug Your Teammate,time,,sec,0:39.85,39.85,2.0,iron-maidens-team-showdown,unknown-72,,,
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Frank Sharpe,Novice T LW (362-),4,Arm over Arm Tug Your Teammate,time,,sec,0:46.94,46.94,1.0,iron-maidens-team-showdown,frank-sharpe,,,
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Unknown 72,Novice T LW (362-),5,Sandbag Over Bar,reps,,reps,10,10.0,2.0,iron-maidens-team-showdown,unknown-72,,,
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Frank Sharpe,Novice T LW (362-),5,Sandbag Over Bar,reps,,reps,1,1.0,1.0,iron-maidens-team-showdown,frank-sharpe,,,
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Alex Lazar,Novice T MW (396-),1,Overhead Press,reps,,reps,11,11.0,1.0,iron-maidens-team-showdown,alex-lazar,,,
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Alex Lazar,Novice T MW (396-),2,Tandem Rising Bar Max Deadlift,max_weight,deadlift,lb,545,545.0,1.0,iron-maidens-team-showdown,alex-lazar,545.0,,unranked
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Alex Lazar,Novice T MW (396-),3,Team Tire Flip,time,,sec,0:53.00,53.0,1.0,iron-maidens-team-showdown,alex-lazar,,,
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Alex Lazar,Novice T MW (396-),4,Arm over Arm Tug Your Teammate,time,,sec,0:42.03,42.03,1.0,iron-maidens-team-showdown,alex-lazar,,,
-2022-08-13,The Iron Maidens Teammate Showdown,uss,Alex Lazar,Novice T MW (396-),5,Sandbag Over Bar,reps,,reps,11,11.0,1.0,iron-maidens-team-showdown,alex-lazar,,,
 2022-08-06,America's Strongest Veteran 2022 (ASV),uss,Derrick Pinckney,Masters Men (Single Class),1,Fingal Fingers,reps,,reps,4+0:51.28,4.0,5.0,america-s-strongest-veteran-2022,derrick-pinckney,,,
 2022-08-06,America's Strongest Veteran 2022 (ASV),uss,Greg Popejoy,Masters Men (Single Class),1,Fingal Fingers,reps,,reps,2+:0:09.70,2.0,3.0,america-s-strongest-veteran-2022,greg-popejoy,,,
 2022-08-06,America's Strongest Veteran 2022 (ASV),uss,William Hansen,Masters Men (Single Class),1,Fingal Fingers,reps,,reps,2+0:12.26,2.0,1.0,america-s-strongest-veteran-2022,william-hansen,,,
@@ -45797,14 +45752,6 @@ date,competition,sanction,athlete,division,event_num,event,event_type,canonical_
 2022-02-12,The Revolution Team Challenge,uss,Unknown 52,Open Women LW (312-),2,Some dumb strongman medley,medley,,sec,31.83,31.83,1.0,the-revolution-team-challenge-1,unknown-52,,,
 2022-02-12,The Revolution Team Challenge,uss,Unknown 52,Open Women LW (312-),3,Last team standing deadlift,max_weight,deadlift,lb,325,325.0,1.0,the-revolution-team-challenge-1,unknown-52,325.0,,unranked
 2022-02-12,The Revolution Team Challenge,uss,Unknown 52,Open Women LW (312-),4,Load every freaking stone,reps,,reps,6,6.0,1.0,the-revolution-team-challenge-1,unknown-52,,,
-2022-02-12,The Revolution Team Challenge,uss,Unknown 46,Open co-ed team LW (370-),1,Axle back and forth,reps,,reps,9,9.0,2.0,the-revolution-team-challenge-1,unknown-46,,,
-2022-02-12,The Revolution Team Challenge,uss,Unknown 63,Open co-ed team LW (370-),1,Axle back and forth,reps,,reps,4,4.0,1.0,the-revolution-team-challenge-1,unknown-63,,,
-2022-02-12,The Revolution Team Challenge,uss,Unknown 46,Open co-ed team LW (370-),2,Some dumb strongman medley,medley,,sec,34.93,34.93,2.0,the-revolution-team-challenge-1,unknown-46,,,
-2022-02-12,The Revolution Team Challenge,uss,Unknown 63,Open co-ed team LW (370-),2,Some dumb strongman medley,medley,,sec,44.27,44.27,1.0,the-revolution-team-challenge-1,unknown-63,,,
-2022-02-12,The Revolution Team Challenge,uss,Unknown 46,Open co-ed team LW (370-),3,Last team standing deadlift,max_weight,deadlift,lb,855,855.0,1.0,the-revolution-team-challenge-1,unknown-46,855.0,,unranked
-2022-02-12,The Revolution Team Challenge,uss,Unknown 63,Open co-ed team LW (370-),3,Last team standing deadlift,max_weight,deadlift,lb,930,930.0,2.0,the-revolution-team-challenge-1,unknown-63,930.0,,unranked
-2022-02-12,The Revolution Team Challenge,uss,Unknown 46,Open co-ed team LW (370-),4,Load every freaking stone,reps,,reps,10,10.0,2.0,the-revolution-team-challenge-1,unknown-46,,,
-2022-02-12,The Revolution Team Challenge,uss,Unknown 63,Open co-ed team LW (370-),4,Load every freaking stone,reps,,reps,9,9.0,1.0,the-revolution-team-challenge-1,unknown-63,,,
 2022-02-12,The Revolution Team Challenge,uss,Unknown 61,Open Mens LW (421-),1,Axle back and forth,reps,,reps,0,0.0,0.0,the-revolution-team-challenge-1,unknown-61,,,
 2022-02-12,The Revolution Team Challenge,uss,David Huckleby,Open Mens LW (421-),1,Axle back and forth,reps,,reps,1,1.0,2.0,the-revolution-team-challenge-1,david-huckleby,,,
 2022-02-12,The Revolution Team Challenge,uss,Unknown 61,Open Mens LW (421-),2,Some dumb strongman medley,medley,,sec,60,60.0,1.0,the-revolution-team-challenge-1,unknown-61,,,

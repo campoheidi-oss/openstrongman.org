@@ -9,9 +9,11 @@
  *   node scripts/import-strongmanresults.js <folder-with-downloaded-csvs>
  *
  * Every kept row is copied byte for byte as published. Rows are only removed,
- * never edited, for two reasons:
+ * never edited, for three reasons:
  *   1. Children's divisions (see KIDS_DIVISION below). Teen divisions are kept.
- *   2. Rows where any field contains an email address (an email typed into the
+ *   2. Team divisions (see TEAM_DIVISION below). OpenStrongman tracks
+ *      individual results only.
+ *   3. Rows where any field contains an email address (an email typed into the
  *      athlete name field at the source).
  *
  * Writes the cleaned files plus SOURCE.json, which records the download's
@@ -31,6 +33,9 @@ const FILES = ['placements.csv'].concat(
 
 // Children's divisions as named at the source. Teen divisions are kept.
 const KIDS_DIVISION = /\bkids?\b|junior titans/i;
+// Team divisions as named at the source, such as "Open T HW (+)" or
+// "Open co-ed team LW (370-)".
+const TEAM_DIVISION = /\bteams?\b|co-?ed|team_null|^\w+\s+T\b/i;
 const EMAIL = /[\w.+-]+@[\w-]+\.[\w.]+/;
 
 // Splits CSV text into records, keeping each record's exact original text
@@ -96,11 +101,13 @@ for (const name of FILES) {
 
   const kept = [recs[0]];
   let kids = 0;
+  let teams = 0;
   let emails = 0;
   for (const rec of recs.slice(1)) {
     if (!rec.trim()) continue;
     const vals = fields(rec);
     if (KIDS_DIVISION.test(vals[divCol] || '')) { kids++; continue; }
+    if (TEAM_DIVISION.test(vals[divCol] || '')) { teams++; continue; }
     if (vals.some((v) => EMAIL.test(v))) { emails++; continue; }
     kept.push(rec);
   }
@@ -110,9 +117,10 @@ for (const name of FILES) {
     source_rows: recs.length - 1,
     kept_rows: kept.length - 1,
     removed_kids_divisions: kids,
+    removed_team_divisions: teams,
     removed_email_in_field: emails,
   };
-  console.log(name + ': kept ' + (kept.length - 1) + ', removed ' + kids + ' kids rows, ' + emails + ' email rows');
+  console.log(name + ': kept ' + (kept.length - 1) + ', removed ' + kids + ' kids rows, ' + teams + ' team rows, ' + emails + ' email rows');
 }
 
 fs.writeFileSync(path.join(OUT, 'SOURCE.json'), JSON.stringify(report, null, 2) + '\n');

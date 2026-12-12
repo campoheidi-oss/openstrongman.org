@@ -1,0 +1,71 @@
+{
+  "source": "https://strongmanresults.com/data/",
+  "license": "CC BY 4.0",
+  "attribution": "Strongman Results (strongmanresults.com); original scoring source: Iron Podium (ironpodium.com)",
+  "imported": "2026-12-12",
+  "files": {
+    "placements.csv": {
+      "source_sha256": "fe0249213974ee2373753b6b34c77a4c11cc2e964ba60708df77e1961bb254e8",
+      "source_rows": 60225,
+      "kept_rows": 60159,
+      "removed_kids_divisions": 31,
+      "removed_email_in_field": 35
+    },
+    "results-2019.csv": {
+      "source_sha256": "08c0c9fff66953ed97a8511cc47d6d7beea8a02a5ca8e5b169704dff3f9bb10d",
+      "source_rows": 290,
+      "kept_rows": 290,
+      "removed_kids_divisions": 0,
+      "removed_email_in_field": 0
+    },
+    "results-2020.csv": {
+      "source_sha256": "a7fdc4f9558bb75cf7e75647b7a87039fc2575cb6ceddd75b418864bcc92adbd",
+      "source_rows": 2916,
+      "kept_rows": 2916,
+      "removed_kids_divisions": 0,
+      "removed_email_in_field": 0
+    },
+    "results-2021.csv": {
+      "source_sha256": "2fc3c4763604561e36906a099fdd8b59ec693f4d2187acafe83bf90a270f6c79",
+      "source_rows": 35529,
+      "kept_rows": 35524,
+      "removed_kids_divisions": 0,
+      "removed_email_in_field": 5
+    },
+    "results-2022.csv": {
+      "source_sha256": "59672e4aa0bd72f9f53e196f96b89119190b628fe3348f549d0cfb1f5745afe0",
+      "source_rows": 48325,
+      "kept_rows": 48321,
+      "removed_kids_divisions": 0,
+      "removed_email_in_field": 4
+    },
+    "results-2023.csv": {
+      "source_sha256": "5d4e0457b61b5ee5f0051eec444a7172268e562f911446181a3297e238551786",
+      "source_rows": 52282,
+      "kept_rows": 52282,
+      "removed_kids_divisions": 0,
+      "removed_email_in_field": 0
+    },
+    "results-2024.csv": {
+      "source_sha256": "870474dc3e45afc5ce1b289d5b9a3e0af376e38752565fcdb01804126408bd8c",
+      "source_rows": 54000,
+      "kept_rows": 53895,
+      "removed_kids_divisions": 80,
+      "removed_email_in_field": 25
+    },
+    "results-2025.csv": {
+      "source_sha256": "69f6a0578afb0d3102dde612d0492b73de84d485d270e4d39627b32df2152edd",
+      "source_rows": 52736,
+      "kept_rows": 52692,
+      "removed_kids_divisions": 0,
+      "removed_email_in_field": 44
+    },
+    "results-2026.csv": {
+      "source_sha256": "d68ee59e482afad4408adf8f12df139908ca466574dc5e2faab4922ddfc72ea4",
+      "source_rows": 47669,
+      "kept_rows": 47519,
+      "removed_kids_divisions": 60,
+      "removed_email_in_field": 90
+    }
+  }
+}

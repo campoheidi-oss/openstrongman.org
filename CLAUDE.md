@@ -23,6 +23,13 @@ as "OpenStrongman" everywhere, never as an individual.
 - Load data with same-site relative paths (`data/...`), never
   `raw.githubusercontent.com` URLs.
 
+## Construction mode
+
+While Settings > Pages > Source is "GitHub Actions", the public site shows only
+`under-construction/` (deployed by `.github/workflows/under-construction.yml`).
+All other pages stay in the repo and keep working locally. To go live again,
+set the Pages source back to "Deploy from a branch" (`main`, root).
+
 ## Files
 
 | Path | Purpose |

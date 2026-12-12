@@ -1,0 +1,38 @@
+# Publishes ONLY the under-construction page to openstrongman.org.
+#
+# This takes effect only while Settings > Pages > Source is set to
+# "GitHub Actions". To bring the full site back, set the source to
+# "Deploy from a branch" (main, / root). Nothing else needs to change.
+name: Deploy under-construction page
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'under-construction/**'
+      - '.github/workflows/under-construction.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: under-construction
+      - id: deployment
+        uses: actions/deploy-pages@v4

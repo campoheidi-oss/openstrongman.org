@@ -36,6 +36,7 @@ set the Pages source back to "Deploy from a branch" (`main`, root).
 | --- | --- |
 | `data/*.csv` | The dataset, one file per competition or year |
 | `data/external/strongmanresults/` | US meet results from Strongman Results: **CC BY 4.0, not CC0**. Credit required. Not in `manifest.json`. Refresh with `scripts/import-strongmanresults.js` |
+| `data/labels/` | Shared filter labels (level, division group, sex, age group). `scripts/build-labels.js` regenerates the Strongman Results label table after each import |
 | `data/DATA-RULES.md` | The data rulebook for people and AI assistants |
 | `CONTRIBUTING.md` | Step-by-step guide for contributors |
 | `CONTRIBUTORS.md` | Opt-in credit list (CRediT roles, ORCID) |

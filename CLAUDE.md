@@ -28,6 +28,7 @@ as "OpenStrongman" everywhere, never as an individual.
 | Path | Purpose |
 | --- | --- |
 | `data/*.csv` | The dataset, one file per competition or year |
+| `data/external/strongmanresults/` | US meet results from Strongman Results: **CC BY 4.0, not CC0**. Credit required. Not in `manifest.json`. Refresh with `scripts/import-strongmanresults.js` |
 | `data/DATA-RULES.md` | The data rulebook for people and AI assistants |
 | `CONTRIBUTING.md` | Step-by-step guide for contributors |
 | `CONTRIBUTORS.md` | Opt-in credit list (CRediT roles, ORCID) |
@@ -57,6 +58,9 @@ to check it still works.
   "gender".
 - Keep each CSV's existing line endings so diffs stay small.
 - Changing existing data rows is the maintainer's call: flag, don't fix.
+
+- Data in `data/external/` keeps its own license. Never relabel it as CC0,
+  and every display that uses it shows the credit line from its README.
 
 ## Writing style for site text
 

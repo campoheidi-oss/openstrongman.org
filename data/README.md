@@ -7,3 +7,7 @@ Each CSV in this folder holds one competition stage, one row per athlete per eve
 - **How to contribute** (process, GitHub steps, review): [../CONTRIBUTING.md](../CONTRIBUTING.md)
 
 License: CC0-1.0 (public domain). See [../CITATION.cff](../CITATION.cff) for how to cite the dataset.
+
+## External data with a different license
+
+`data/external/strongmanresults/` holds US meet results from [Strongman Results](https://strongmanresults.com) (original scoring source: [Iron Podium](https://ironpodium.com)). Those files are **CC BY 4.0, not CC0**, and must be credited when reused. See the README in that folder.
